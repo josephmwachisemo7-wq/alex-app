@@ -1,0 +1,6 @@
+{
+  "name": "Alex",
+  "description": "An offline-first conversation companion for sincere compliments, respectful texting practice, and practical communication lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
